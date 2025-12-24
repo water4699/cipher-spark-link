@@ -2,7 +2,7 @@
 
 import { ConnectButton } from "@rainbow-me/rainbowkit";
 import { Card } from "@/components/ui/card";
-import { Wallet, Shield, Lock } from "lucide-react";
+import Image from "next/image";
 
 export const WalletConnect = () => {
   return (
@@ -94,10 +94,11 @@ export const WalletConnect = () => {
                             }}
                           >
                             {chain.iconUrl && (
-                              <img
+                              <Image
                                 alt={chain.name ?? 'Chain icon'}
                                 src={chain.iconUrl}
-                                style={{ width: 24, height: 24 }}
+                                width={24}
+                                height={24}
                               />
                             )}
                           </div>

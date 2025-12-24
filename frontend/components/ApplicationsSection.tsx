@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { Plus, RefreshCw, AlertTriangle } from "lucide-react";
+import { Plus, RefreshCw } from "lucide-react";
 import { useAccount } from "wagmi";
 import { useState } from "react";
 import { useHelpCrypt } from "@/hooks/useHelpCrypt";

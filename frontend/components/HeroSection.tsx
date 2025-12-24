@@ -2,7 +2,7 @@
 
 import { Button } from "@/components/ui/button";
 import { Logo } from "@/components/Logo";
-import { ArrowRight, Shield, Heart, Lock, Sparkles } from "lucide-react";
+import { ArrowRight, Shield, Heart, Lock } from "lucide-react";
 
 export const HeroSection = () => {
   const scrollToApplications = () => {
